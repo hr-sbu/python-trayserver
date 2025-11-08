@@ -1,0 +1,13 @@
+[project]
+name = "trayserver"
+version = "3.0"
+dependencies = [
+	"bottle",
+	"requests",
+	"PySide6",
+	"comtypes"
+]
+
+[[tool.mypy.overrides]]
+module = ["bottle.*", "requests.*", "comtypes.*"]
+ignore_missing_imports = true
